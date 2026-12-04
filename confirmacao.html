@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>NEXUS | Confirmação de cadastro</title>
+<script>
+const query = new URLSearchParams(location.search);
+const hash = new URLSearchParams(location.hash.slice(1));
+const falha = ["error", "error_code", "error_description"].some(
+k => query.has(k) || hash.has(k)
+);
+history.replaceState(null, "", location.pathname);
+</script>
+<style>
+
+    {box-sizing:border-box}
+    body {
+        margin:0;
+        background:#edf3fa;
+        font-family:Arial,sans-serif;
+        color:#17365d;
+        min-height:100vh;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        padding:20px;
+    }
+    main {
+        background:white;
+        max-width:520px;
+        width:100%;
+        padding:25px;
+        border:1px solid #dce6f5;
+        border-radius:20px;
+        text-align:center;
+        box-shadow:0 8px 30px #17365d12;
+    }
+    img {
+        width:100%;
+        border-radius:12px;
+    }
+    h1 {
+        color:#123b80;
+        font-size:26px;
+    }
+    p {
+        font-size:17px;
+        line-height:1.6;
+    }
+    .aviso {
+        background:#edf5ff;
+        padding:18px;
+        border-radius:12px;
+    }
+    a {
+        display:block;
+        background:#075bcc;
+        color:white;
+        padding:16px;
+        margin-top:25px;
+        border-radius:10px;
+        text-decoration:none;
+        font-weight:bold;
+    }
+    footer {
+        margin-top:25px;
+        font-size:13px;
+        line-height:1.6;
+    }
+    </style>
+    </head>
+    <body>
+    <main>
+    <img src="https://hjrwquqrlvugvnlxgklh.supabase.co/storage/v1/object/public/nexus-identidade-visual/nexus-cabecalho-login.jpg" alt="NEXUS Talentos Reais">
+
+<h1 id="titulo">Confirmação de cadastro</h1>
+<p id="mensagem">Retorne ao aplicativo NEXUS e entre utilizando seu e-mail e sua senha.</p>
+<div class="aviso" id="orientacao">
+Se o acesso ainda não estiver liberado, solicite uma nova confirmação de cadastro.
+</div>
+<a href="https://www.universonexus.com.br">
+CONHECER O UNIVERSO NEXUS
+</a>
+<footer>
+<strong>Equipe NEXUS</strong><br>
+Conheça seu perfil. Encontre caminhos.
+Conecte oportunidades.
+</footer>
+</main>
+<script>
+if (falha) {
+document.getElementById("titulo").textContent =
+"Não foi possível confirmar o cadastro";
+document.getElementById("mensagem").textContent =
+"O link pode estar vencido ou já ter sido utilizado.";
+document.getElementById("orientacao").textContent =
+"Retorne ao aplicativo NEXUS e solicite uma nova confirmação, se necessário.";
+}
+</script>
+</body>
+</html>
