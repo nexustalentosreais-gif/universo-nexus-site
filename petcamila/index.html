@@ -63,6 +63,10 @@
 @media(max-width:500px){.service-grid{grid-template-columns:1fr;gap:16px}.service-card .photo{width:100%;height:auto}.service-content{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:14px 16px}.service-content .text-link{font-size:15px}}
 .booking-error{margin:0;padding:12px 13px;border:1px solid #e7a5a0;border-radius:10px;background:#fff0ed;color:#8b2424;font-size:14px;font-weight:650;line-height:1.45}
 .form-grid [aria-invalid="true"]{border-color:#b54741;box-shadow:0 0 0 1px #b54741}
+.social-links{margin:3px auto 10px}
+.instagram-link{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:9px 17px;max-width:100%;min-height:44px;border:1px solid #9ab3a1;border-radius:13px;background:#f7fbf1;color:var(--green);text-decoration:none;line-height:1.35}
+.instagram-link:hover{background:#dfead9;text-decoration:underline;text-underline-offset:3px}
+.instagram-link span{font-size:14px;overflow-wrap:anywhere;font-weight:500}
 </style>
 </head>
 <body>
@@ -104,7 +108,7 @@
 <div class="catalog" id="catalog" aria-live="polite" hidden><h3 id="catalog-title"></h3><p id="catalog-message"></p><div class="product-list" id="product-list"></div></div>
 </div>
 </div></section>
-<section class="contact-band" id="contato"><div class="container contact-grid"><h2>Fale com a Camila</h2><p>Camila Cazarin · Estética Animal</p><a class="contact-phone" href="https://wa.me/5514998744737" target="_blank" rel="noopener noreferrer">(14) 99874-4737</a><hr><h3>Localização</h3><address class="contact-address">Av. São João, nº 60<br>Centro – Iacanga/SP</address><a class="text-link map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+S%C3%A3o+Jo%C3%A3o%2C+60%2C+Centro%2C+Iacanga%2C+SP%2C+Brasil" target="_blank" rel="noopener noreferrer">Como chegar</a><hr><h3>Horário de atendimento</h3><p>Segunda a sexta-feira</p><p>8h às 11h · 13h às 17h</p><button type="button" class="btn" id="contact-button">Chamar no WhatsApp</button></div></section>
+<section class="contact-band" id="contato"><div class="container contact-grid"><h2>Fale com a Camila</h2><p>Camila Cazarin · Estética Animal</p><a class="contact-phone" href="https://wa.me/5514998744737" target="_blank" rel="noopener noreferrer">(14) 99874-4737</a><div class="social-links"><a class="instagram-link" href="https://www.instagram.com/camilacazarin_esteticaanimal?lqvp=MjFlOTdzc2hkczlp" target="_blank" rel="noopener noreferrer"><strong>Instagram da Camila</strong><span>@camilacazarin_esteticaanimal</span></a></div><hr><h3>Localização</h3><address class="contact-address">Av. São João, nº 60<br>Centro – Iacanga/SP</address><a class="text-link map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+S%C3%A3o+Jo%C3%A3o%2C+60%2C+Centro%2C+Iacanga%2C+SP%2C+Brasil" target="_blank" rel="noopener noreferrer">Como chegar</a><hr><h3>Horário de atendimento</h3><p>Segunda a sexta-feira</p><p>8h às 11h · 13h às 17h</p><button type="button" class="btn" id="contact-button">Chamar no WhatsApp</button></div></section>
 </main>
 <footer><div class="container"><div class="footer-brand">Pet Camila</div><p class="footer-copy">Carinho em cada cuidado.</p><p class="visits" id="visits">Visitas neste navegador: —</p></div></footer>
 <dialog id="booking" aria-labelledby="booking-title">
